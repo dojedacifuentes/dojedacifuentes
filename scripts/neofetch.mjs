@@ -56,7 +56,7 @@ const total = Object.values(langs).reduce((a, b) => a + b, 0) || 1;
 const top = Object.entries(langs).sort((a, b) => b[1] - a[1]).slice(0, 5)
   .map(([k, v]) => [k, (v / total) * 100]);
 const days = Math.floor((Date.now() - new Date(user.created_at)) / 86400000);
-const latest = [...repos].sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))[0];
+const latest = repos.filter((r) => r.name.toLowerCase() !== USER.toLowerCase()).sort((a, b) => new Date(b.pushed_at) - new Date(a.pushed_at))[0];
 const ago = (d) => {
   const h = Math.floor((Date.now() - new Date(d)) / 3600000);
   return h < 1 ? "hace minutos" : h < 24 ? `hace ${h} h` : `hace ${Math.floor(h / 24)} d`;
