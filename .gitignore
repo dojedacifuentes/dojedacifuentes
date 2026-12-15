@@ -1,0 +1,5 @@
+preview.html
+respaldo-metadatos-*.json
+assets/neofetch.svg
+dist/
+node_modules/
