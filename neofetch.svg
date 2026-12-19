@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="514" viewBox="0 0 1200 514" role="img" aria-label="neofetch de dojedacifuentes">
+<defs>
+  <filter id="glow" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="artg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ff9c"/><stop offset="1" stop-color="#5ccfe6"/></linearGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#fff" opacity="0.022"/></pattern>
+  <style>text{font-family:'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'DejaVu Sans Mono',Menlo,monospace;font-size:16px}.s{font-size:12px}</style>
+</defs>
+<rect width="1200" height="514" rx="14" fill="#05080d"/>
+<rect x="12" y="12" width="1176" height="490" rx="10" fill="#0a0f16" stroke="#1c2633"/>
+<text x="44" y="48" fill="#00ff9c">diego@pucv<tspan fill="#d7dae0">:</tspan><tspan fill="#5ccfe6">~</tspan><tspan fill="#d7dae0">$ neofetch</tspan></text>
+<g fill="url(#artg)" filter="url(#glow)">
+<text x="56" y="88" xml:space="preserve">               .               </text>
+<text x="56" y="114" xml:space="preserve">               |               </text>
+<text x="56" y="140" xml:space="preserve">     __________|__________     </text>
+<text x="56" y="166" xml:space="preserve">    |          |          |    </text>
+<text x="56" y="192" xml:space="preserve">   / \         |         / \   </text>
+<text x="56" y="218" xml:space="preserve">  /   \        |        /   \  </text>
+<text x="56" y="244" xml:space="preserve"> /     \       |       /     \ </text>
+<text x="56" y="270" xml:space="preserve">'-------'      |      '-------'</text>
+<text x="56" y="296" xml:space="preserve">               |               </text>
+<text x="56" y="322" xml:space="preserve">      01001001 | 01000001      </text>
+<text x="56" y="348" xml:space="preserve">             __|__             </text>
+<text x="56" y="374" xml:space="preserve">            |_____|            </text>
+</g>
+<text x="411.59999999999997" y="88" xml:space="preserve"><tspan fill="#00ff9c">diego</tspan><tspan fill="#5c6773">@</tspan><tspan fill="#00ff9c">github</tspan></text>
+<text x="411.59999999999997" y="114" xml:space="preserve"><tspan fill="#5c6773">──────────────────</tspan></text>
+<text x="411.59999999999997" y="140" xml:space="preserve"><tspan fill="#5ccfe6">Usuario   </tspan><tspan fill="#d7dae0">dojedacifuentes</tspan></text>
+<text x="411.59999999999997" y="166" xml:space="preserve"><tspan fill="#5ccfe6">Oficio    </tspan><tspan fill="#d7dae0">Derecho × IA × código</tspan></text>
+<text x="411.59999999999997" y="192" xml:space="preserve"><tspan fill="#5ccfe6">Base      </tspan><tspan fill="#d7dae0">PUCV · Escuela de Derecho</tspan></text>
+<text x="411.59999999999997" y="218" xml:space="preserve"><tspan fill="#5ccfe6">Uptime    </tspan><tspan fill="#d7dae0">231 días en GitHub</tspan></text>
+<text x="411.59999999999997" y="244" xml:space="preserve"><tspan fill="#5ccfe6">Repos     </tspan><tspan fill="#d7dae0">107 públicos · 75 desplegados</tspan></text>
+<text x="411.59999999999997" y="270" xml:space="preserve"><tspan fill="#5ccfe6">Commits   </tspan><tspan fill="#d7dae0">1.072 en ramas principales</tspan></text>
+<text x="411.59999999999997" y="296" xml:space="preserve"><tspan fill="#5ccfe6">Shell     </tspan><tspan fill="#d7dae0">HTML · TypeScript · JavaScript</tspan></text>
+<text x="411.59999999999997" y="322" xml:space="preserve"><tspan fill="#5ccfe6">Stack     </tspan><tspan fill="#d7dae0">React×53  Next.js×36  Framer Motion×31  Vite×22  Zustand×13</tspan></text>
+<text x="411.59999999999997" y="348" xml:space="preserve"><tspan fill="#5ccfe6">Último    </tspan><tspan fill="#ffcc66">empo-inc-audios </tspan><tspan fill="#5c6773">(hace 2 d)</tspan></text>
+<text x="411.59999999999997" y="374" xml:space="preserve"><tspan fill="#5ccfe6">Proyecto  </tspan><tspan fill="#c792ea">EVA</tspan><tspan fill="#d7dae0"> — Entidad de Vigilancia y Autonomía</tspan></text>
+<rect x="411.59999999999997" y="406" width="734.4000000000001" height="10" rx="5" fill="#1c2633"/><rect x="411.59999999999997" y="406" width="512.079625943182" height="10" fill="#e34c26"/><rect x="925.6796259431819" y="406" width="122.55567957515612" height="10" fill="#3178c6"/><rect x="1050.235305518338" y="406" width="53.877932823958844" height="10" fill="#f1e05a"/><rect x="1106.1132383422969" y="406" width="19.631873978246453" height="10" fill="#663399"/><rect x="1127.7451123205433" y="406" width="11.13200463774816" height="10" fill="#3572A5"/><circle cx="416.59999999999997" cy="432" r="5" fill="#e34c26"/><text class="s" x="426.59999999999997" y="436" fill="#d7dae0">HTML 70.0%</text><circle cx="524.5999999999999" cy="432" r="5" fill="#3178c6"/><text class="s" x="534.5999999999999" y="436" fill="#d7dae0">TypeScript 17.0%</text><circle cx="676.9999999999999" cy="432" r="5" fill="#f1e05a"/><text class="s" x="686.9999999999999" y="436" fill="#d7dae0">JavaScript 7.6%</text><circle cx="821.9999999999999" cy="432" r="5" fill="#663399"/><text class="s" x="831.9999999999999" y="436" fill="#d7dae0">CSS 2.9%</text><circle cx="915.1999999999999" cy="432" r="5" fill="#3572A5"/><text class="s" x="925.1999999999999" y="436" fill="#d7dae0">Python 1.8%</text><rect x="411.59999999999997" y="462" width="30" height="16" fill="#0a0f16" stroke="#1c2633"/><rect x="445.59999999999997" y="462" width="30" height="16" fill="#ff5f57" stroke="#1c2633"/><rect x="479.59999999999997" y="462" width="30" height="16" fill="#00ff9c" stroke="#1c2633"/><rect x="513.5999999999999" y="462" width="30" height="16" fill="#ffcc66" stroke="#1c2633"/><rect x="547.5999999999999" y="462" width="30" height="16" fill="#3178c6" stroke="#1c2633"/><rect x="581.5999999999999" y="462" width="30" height="16" fill="#c792ea" stroke="#1c2633"/><rect x="615.5999999999999" y="462" width="30" height="16" fill="#5ccfe6" stroke="#1c2633"/><rect x="649.5999999999999" y="462" width="30" height="16" fill="#d7dae0" stroke="#1c2633"/><text class="s" x="1156" y="488" text-anchor="end" fill="#5c6773">actualizado 2026-12-19 · se regenera solo cada día</text>
+<rect x="12" y="12" width="1176" height="490" rx="10" fill="url(#scan)"/>
+</svg>
